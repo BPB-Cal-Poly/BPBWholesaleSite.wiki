@@ -5,6 +5,7 @@ Our Customer Interface must be designed to handle all of the following ways that
 ---------------
 ## Basic ways to order:
 1. A  CART ORDER is when a specific customer places a specific order for a specific date.  For example:
+    
     > Novo would like 4 baguettes and 4 bags of buns for Wednesday
 
 <br>
