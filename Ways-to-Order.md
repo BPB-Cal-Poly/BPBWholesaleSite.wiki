@@ -46,8 +46,10 @@ Our Customer Interface must be designed to handle all of the following ways that
 
 <br>
 
-5. Or, on similiar occasions, they will simply ask to increase their standing order by a certain amount:
+5. Or, on similar occasions, they will simply ask to increase their standing order by a certain amount:
 
     > Please add 5 morning buns to Coastal Peak order on Thurs.
 
-    
+<br>
+
+6. All products have LEAD TIMES, meaning that a certain amount of time is needed between ordering a product and delivering it.  Production processes and delivery logistics are factors that contribute to the duration of this lead time.  When a customer is placing their order, we would like them to see all of the products we offer, BUT if a product is not available for the date they would like, they should see the next available delivery date and be asked if they would like to schedule delivery for that date instead.  They can choose to schedule their ENTIRE delivery for that alternate date, or just that product.  
