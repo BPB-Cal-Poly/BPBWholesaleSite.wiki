@@ -1,0 +1,1 @@
+![](https://github.com/danberkeland/BPBWholesaleSite/blob/main/WholesaleWireframe/resources/MobileWholesale.png)
